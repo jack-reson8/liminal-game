@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://slotpopup"]
+
+[ext_resource type="Script" path="res://scripts/SlotPopup.gd" id="1"]
+
+[node name="SlotPopup" type="CanvasLayer"]
+script = ExtResource("1")
